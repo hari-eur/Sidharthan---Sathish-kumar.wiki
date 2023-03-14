@@ -1,0 +1,77 @@
+1)
+#include <stdio.h>
+#define print(x) printf("Welcome to %s",#x); 
+#define PRINT(X,Y) printf("Hello to %s: Welcome to %s",#X,#Y);
+int main()
+{
+    char data[10],data1[10],data2[10];
+    print(embedUR Teams);
+    printf("\n");
+    PRINT(SIDHARTHAN,EMBEDUR);
+
+    return 0;
+}
+
+Ouput
+<img width="274" alt="image" src="https://user-images.githubusercontent.com/75293719/225049304-14866a00-e98f-48a4-b777-36b2697059ec.png">
+
+2)
+
+#include <stdio.h>
+
+int main()
+{
+    int n,m,i,j;
+    scanf("%d",&n);
+    scanf("%d",&m);
+    int arr[n][n];
+    for(i = 0 ; i<n ; i++){
+        for(j = 0 ; j < n ; j++){
+            scanf("%d",&arr[i][j]);
+        }
+        printf("\n");
+    }
+    
+    for(i = 0 ; i<n ; i++){
+        for(j = 0 ; j < n ; j++){
+                if( arr[i][j] == m ){
+                    arr[i][j] = arr[i - 1][j];
+                }
+        printf("%d ",arr[i][j]);
+    }
+   
+    printf("\n");
+}
+}
+
+OUTPUT:
+<img width="644" alt="image" src="https://user-images.githubusercontent.com/75293719/225054378-4b34a1d6-55b9-4b17-a861-644131849133.png">
+
+3)
+
+#include <stdio.h>
+#include <string.h>
+char str[150];
+void sort() {
+ 	int i, j;
+ 	char tem;
+ 	int SLength = strlen(str);
+ 	for (i = 0; i < SLength - 1; i++) {
+   		for (j = i + 1; j < SLength; j++) {
+     		if (str[i] > str[j]) {
+       			tem = str[i];
+       			str[i] = str[j];
+       			str[j] = tem;
+     		}
+   		}
+ 	}
+}
+int main() {
+ 	scanf("%s",str);
+ 	sort();
+ 	printf("%s",str);
+ 	return 0;
+}
+
+OUTPUT
+<img width="482" alt="image" src="https://user-images.githubusercontent.com/75293719/225057878-6cdb69c0-e84b-42a8-8b12-14e9cb9f9df7.png">
