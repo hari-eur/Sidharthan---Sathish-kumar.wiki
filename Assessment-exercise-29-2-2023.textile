@@ -1,0 +1,82 @@
+2) i)
+#include <stdio.h>
+  
+int main()
+{
+    int i;
+    char array[][20] = { "emberUR1", "embedUR2", "embedUR3" };
+    for (i = 0; i < 3; i++)
+        printf("%s", array[i]);
+  
+    return 0;
+}
+OUTPUT
+<img width="273" alt="image" src="https://user-images.githubusercontent.com/75293719/228421330-779006fa-2a85-4b41-a65c-ceac247de5c1.png">
+
+
+ii)
+#include <stdio.h>
+#include<string.h>
+  
+int main()
+{
+    int i,len;
+    char str[8];
+    scanf("%s",str);
+    len = strlen(str);
+    for(i = 0 ;str[i] != '\0' ; i++){
+        if(len <= 8 && (str[i]>='a' && str[i]<='z') && (str[i]>='A' && str[i]<='Z') && (str[i]>='0'&& str[i]<='9')){
+            printf("%c ",str[i]);
+        }
+        
+    }
+    
+}
+OUTPUT
+<img width="211" alt="image" src="https://user-images.githubusercontent.com/75293719/228423073-e62080e9-c434-4d44-80bf-70f0bd2270b5.png">
+
+3)
+#include <stdio.h>
+#include<string.h>
+  
+int main()
+{
+  int i ;
+  int arr[5]={5,4,3,2,1};
+  for(i = 0 ;i<5 ; i++){
+      printf("%d ",*(arr + i));
+  }
+    
+}
+OUTPUT :
+<img width="254" alt="image" src="https://user-images.githubusercontent.com/75293719/228423960-004a05dd-6b1f-4709-89d4-083edb640caf.png">
+
+
+5)
+#include<stdio.h>  
+#include<stdlib.h>  
+int main(){  
+  int n,i,*ptr,sum=0;    
+    scanf("%d",&n);    
+    ptr=(int*)malloc(n*sizeof(int));   
+    if(ptr==NULL)                         
+    {    
+        printf("empty");    
+        exit(0);    
+    }    
+     
+    for(i=0;i<n;++i)    
+    {    
+        scanf("%d",ptr+i);    
+        sum+=*(ptr+i);    
+    }    
+    printf("Sum=%d",sum);    
+    free(ptr);     
+return 0;  
+} 
+
+OUTPUT:
+<img width="257" alt="image" src="https://user-images.githubusercontent.com/75293719/228424778-9e36f347-5324-42db-9eac-a8e110d2a84e.png">
+
+
+
