@@ -7,7 +7,8 @@ Create the new directory using the mkdir command.
 Check if the file already exists in the directory using the test command. For example, to
 check if a file named "newfile.txt" already exists in the "newdir" directory.
 
-<img width="288" alt="image" src="https://user-images.githubusercontent.com/75293719/232686853-51e58124-6fbc-48ac-b76b-bd138f28b3a7.png">
+<img width="190" alt="image" src="https://user-images.githubusercontent.com/75293719/232695338-cd2f4aae-9d4f-4926-92fb-9071b534727a.png">
+
 
 2.Get the Absolute path and relative path of the file you created
 
