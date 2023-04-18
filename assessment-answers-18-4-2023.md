@@ -25,6 +25,8 @@ step
 clear: ls
 wc newfile.txt
 head newfile.txt
+
+
 <img width="382" alt="image" src="https://user-images.githubusercontent.com/75293719/232777694-a803a41a-962f-47ae-b564-6d513dd60a6a.png">
 
 
