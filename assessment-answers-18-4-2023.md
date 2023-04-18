@@ -20,7 +20,13 @@ C:\Users\sidha~/Desktop/linux/newdir$
 3. Select a random file and do the following:
 * Count the no. of lines, words in the file
 * Display the list 10 lines of a file
-<img width="380" alt="image" src="https://user-images.githubusercontent.com/75293719/232687277-f9ea8fa6-d8f7-4ee8-ab6b-f175278af808.png">
+
+step
+clear: ls
+wc newfile.txt
+head newfile.txt
+<img width="382" alt="image" src="https://user-images.githubusercontent.com/75293719/232777694-a803a41a-962f-47ae-b564-6d513dd60a6a.png">
+
 
 
 
